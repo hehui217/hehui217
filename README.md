@@ -18,7 +18,7 @@ Arduino UNO R3 + Python 上位机 + 本地大模型的离线环境监测与语�
 - **AI 五层**：Router → Worker → Verifier → ToolRegistry → 执行；模型只出意图，代码决定放行
 - **安全互锁**：告警期间蜂鸣器/风扇等手动命令被固件与授权层双重拒绝
 - **RAG 环境问答**：65 条环境知识库 + BM25，数字受 Verifier 白名单约束
-- **152 项 pytest**：150 通过 / 2 跳过，覆盖路由、授权、判级、RAG、唤醒
+- **152 项 pytest**：完整资源 150 通过 / 2 跳过；归档未含模型/歌曲时 145 通过 / 7 跳过（相关 5 项自动跳过），覆盖路由、授权、判级、RAG、唤醒
 - **工程化细节**：单实例保护、6 秒心跳退化、串口热插拔恢复
 
 **技术栈**：Arduino C++ · Python 3.13 · Tkinter · pyserial · llama.cpp · sherpa-onnx · jieba · edge-tts · PyInstaller
