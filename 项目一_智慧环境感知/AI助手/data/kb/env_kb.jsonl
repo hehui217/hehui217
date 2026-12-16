@@ -1,0 +1,65 @@
+{"id": "env_001", "title": "舒适三要素", "tags": ["general"], "text": "人体舒适度主要由温度、湿度和空气流通共同决定，只看一项容易误判。", "source": "环境舒适度常识"}
+{"id": "env_002", "title": "通风优先", "tags": ["general", "air_fair", "air_bad"], "text": "室内空气变差时，短时开窗对流通常比喷香薰更有效。", "source": "WHO 室内空气质量指南"}
+{"id": "env_003", "title": "分时段通风", "tags": ["general"], "text": "早晚各通风一次，每次十到十五分钟，比长时间开条缝更保温。", "source": "环境舒适度常识"}
+{"id": "env_004", "title": "敏感人群", "tags": ["general"], "text": "老人和儿童对温度变化更敏感，舒适区间应适当收窄。", "source": "GB 50736 供暖通风设计规范"}
+{"id": "env_005", "title": "风感体感", "tags": ["general", "temp_warm"], "text": "同样温度下，有风时体感会偏低，风扇不宜长时间直吹。", "source": "ASHRAE 55 热舒适标准"}
+{"id": "env_006", "title": "湿度与体感", "tags": ["general", "humi_high", "humi_wet"], "text": "湿度偏高时汗液不易蒸发，人会感觉更闷。", "source": "ASHRAE 55 热舒适标准"}
+{"id": "env_007", "title": "冬季取暖", "tags": ["general", "temp_cold", "humi_dry"], "text": "取暖时室内容易变干，可以配合加湿或放置水盆。", "source": "环境舒适度常识"}
+{"id": "env_008", "title": "夏季空调", "tags": ["general", "temp_hot"], "text": "空调温度不宜设得过低，室内外温差过大会增加不适。", "source": "环境舒适度常识"}
+{"id": "env_009", "title": "偏冷先添衣", "tags": ["temp_cold"], "text": "室温偏低时先添衣，再考虑提高取暖温度。", "source": "环境舒适度常识"}
+{"id": "env_010", "title": "关窗保温", "tags": ["temp_cold"], "text": "偏冷时关好门窗、拉上窗帘，可以减少热量散失。", "source": "GB 50736 供暖通风设计规范"}
+{"id": "env_011", "title": "局部取暖", "tags": ["temp_cold"], "text": "手脚冰凉可用热水袋或暖手宝局部取暖，注意避免烫伤。", "source": "环境舒适度常识"}
+{"id": "env_012", "title": "冬季通风", "tags": ["temp_cold"], "text": "天气冷也要通风，可选中午气温较高时短时开窗。", "source": "环境舒适度常识"}
+{"id": "env_013", "title": "风扇降温", "tags": ["temp_warm", "temp_hot"], "text": "偏热时用风扇促进空气流动，比直接调低空调更省电。", "source": "环境舒适度常识"}
+{"id": "env_014", "title": "空调除湿降温", "tags": ["temp_hot", "combo_muggy"], "text": "又热又潮时，空调除湿模式常比单纯降温更舒服。", "source": "家电使用常识"}
+{"id": "env_015", "title": "避免直吹", "tags": ["temp_warm", "temp_hot"], "text": "出汗后不要对着风口直吹，容易着凉。", "source": "环境舒适度常识"}
+{"id": "env_016", "title": "高温补水", "tags": ["temp_hot"], "text": "高温环境要及时补水，少量多次更合适。", "source": "环境舒适度常识"}
+{"id": "env_017", "title": "遮阳降温", "tags": ["temp_warm", "temp_hot"], "text": "白天拉上遮光帘，可以明显降低室温。", "source": "环境舒适度常识"}
+{"id": "env_018", "title": "错峰通风", "tags": ["temp_hot"], "text": "室外比室内凉快的清晨或傍晚，适合开窗换气。", "source": "环境舒适度常识"}
+{"id": "env_019", "title": "加湿方式", "tags": ["humi_dry"], "text": "空气干燥时可用加湿器，也可在室内放置一盆清水。", "source": "环境舒适度常识"}
+{"id": "env_020", "title": "加湿器清洁", "tags": ["humi_dry"], "text": "加湿器要定期清洗，避免细菌随水雾扩散。", "source": "GB/T 18883 室内空气质量标准"}
+{"id": "env_021", "title": "干燥与呼吸道", "tags": ["humi_dry"], "text": "空气过干会刺激咽喉和皮肤，湿度回升后会缓解。", "source": "环境舒适度常识"}
+{"id": "env_022", "title": "绿植增湿", "tags": ["humi_dry", "general"], "text": "适量绿植和水景能增加局部湿度，但效果有限。", "source": "环境舒适度常识"}
+{"id": "env_023", "title": "干燥护肤", "tags": ["humi_dry"], "text": "干燥季节注意护肤和饮水，减少皮肤紧绷。", "source": "环境舒适度常识"}
+{"id": "env_024", "title": "除湿优先", "tags": ["humi_high", "humi_wet"], "text": "潮湿时优先使用除湿机或空调除湿模式。", "source": "家电使用常识"}
+{"id": "env_025", "title": "通风防潮", "tags": ["humi_high", "humi_wet"], "text": "天气晴朗干燥时开窗通风，是最经济的除湿方式。", "source": "环境舒适度常识"}
+{"id": "env_026", "title": "霉变风险", "tags": ["humi_wet", "combo_mold"], "text": "湿度长期偏高容易滋生霉菌，墙角和衣柜要重点检查。", "source": "WHO 室内空气质量指南"}
+{"id": "env_027", "title": "衣物防霉", "tags": ["humi_wet"], "text": "潮湿天衣物被褥要勤晾晒，收纳前确保干透。", "source": "环境舒适度常识"}
+{"id": "env_028", "title": "卫生间排湿", "tags": ["humi_wet"], "text": "洗澡后开排气扇或开窗，把水汽排出去。", "source": "环境舒适度常识"}
+{"id": "env_029", "title": "雨天关窗", "tags": ["humi_wet"], "text": "回南天或雨天尽量少开窗，避免湿气进入。", "source": "环境舒适度常识"}
+{"id": "env_030", "title": "除湿机水箱", "tags": ["humi_wet"], "text": "除湿机水箱要及时倒空，避免水汽二次蒸发。", "source": "家电使用常识"}
+{"id": "env_031", "title": "轻度污染通风", "tags": ["air_fair"], "text": "空气质量一般时，开窗对流十分钟左右就能明显改善。", "source": "GB/T 18883 室内空气质量标准"}
+{"id": "env_032", "title": "减少污染源", "tags": ["air_bad"], "text": "空气质量偏差时，减少室内香薰、油烟等额外污染源。", "source": "WHO 室内空气质量指南"}
+{"id": "env_033", "title": "严重污染", "tags": ["air_worse"], "text": "空气质量很差时关窗并开启净化设备，减少户外活动。", "source": "WHO 室内空气质量指南"}
+{"id": "env_034", "title": "做饭油烟", "tags": ["air_fair", "air_bad"], "text": "做饭时开抽油烟机并延迟几分钟关闭，减少油烟残留。", "source": "环境舒适度常识"}
+{"id": "env_035", "title": "净化器滤网", "tags": ["air_bad", "air_worse"], "text": "空气净化器滤网要按期更换，否则净化效果会打折。", "source": "家电使用常识"}
+{"id": "env_036", "title": "污染天通风", "tags": ["air_worse"], "text": "室外污染严重时，选污染较轻的时段短时通风。", "source": "WHO 室内空气质量指南"}
+{"id": "env_037", "title": "绿植与空气", "tags": ["air_fair", "general"], "text": "绿植对空气有一定美化作用，但不能替代通风和净化器。", "source": "环境舒适度常识"}
+{"id": "env_038", "title": "照明舒适", "tags": ["light_dim"], "text": "光线偏暗时及时开灯，避免长时间眯眼用眼。", "source": "环境舒适度常识"}
+{"id": "env_039", "title": "读写照明", "tags": ["light_dim", "light_dark"], "text": "读写时保证桌面照度，光源放在惯用手对侧可减少阴影。", "source": "环境舒适度常识"}
+{"id": "env_040", "title": "太暗提醒", "tags": ["light_dark"], "text": "传感器读数偏大表示环境变暗，白天也应注意采光。", "source": "系统光照语义说明"}
+{"id": "env_041", "title": "夜间用光", "tags": ["light_dark"], "text": "夜间使用柔和的暖色灯光，睡前减少强光刺激。", "source": "环境舒适度常识"}
+{"id": "env_042", "title": "屏幕与环境光", "tags": ["light_dim"], "text": "屏幕亮度应与环境光接近，过暗过亮都容易疲劳。", "source": "环境舒适度常识"}
+{"id": "env_043", "title": "闷热先通风", "tags": ["combo_muggy", "temp_warm", "humi_high"], "text": "闷热天气先通风再降温，单开风扇可能只是搅动湿热空气。", "source": "ASHRAE 55 热舒适标准"}
+{"id": "env_044", "title": "闷热组合", "tags": ["combo_muggy", "temp_hot", "humi_wet"], "text": "闷热时空调除湿配合风扇，体感改善更明显。", "source": "家电使用常识"}
+{"id": "env_045", "title": "防霉组合", "tags": ["combo_mold", "humi_wet", "air_bad"], "text": "潮湿加空气差的环境容易霉变，通风和除湿要同时做。", "source": "WHO 室内空气质量指南"}
+{"id": "env_046", "title": "霉斑处理", "tags": ["combo_mold"], "text": "发现霉斑先改善湿度，再清洁表面并保持干燥。", "source": "环境舒适度常识"}
+{"id": "env_047", "title": "湿冷体感", "tags": ["combo_dampcold", "temp_cold", "humi_wet"], "text": "湿冷比干冷更伤体感，保暖的同时要注意除湿。", "source": "ASHRAE 55 热舒适标准"}
+{"id": "env_048", "title": "湿冷关节", "tags": ["combo_dampcold"], "text": "湿冷天气注意关节保暖，避免久坐不动。", "source": "环境舒适度常识"}
+{"id": "env_049", "title": "晨起通风", "tags": ["general"], "text": "起床后开窗换气，可以降低一夜积累的二氧化碳。", "source": "环境舒适度常识"}
+{"id": "env_050", "title": "睡眠环境", "tags": ["temp_ok", "humi_ok", "general"], "text": "睡眠时温度略低于白天更易入睡，保持安静和微暗。", "source": "ASHRAE 55 热舒适标准"}
+{"id": "env_051", "title": "运动后", "tags": ["temp_hot"], "text": "运动后先擦干汗再吹风，避免冷热交替着凉。", "source": "环境舒适度常识"}
+{"id": "env_052", "title": "宠物与湿度", "tags": ["humi_wet"], "text": "潮湿环境里宠物用品要勤晒，减少异味和霉菌。", "source": "环境舒适度常识"}
+{"id": "env_053", "title": "湿度舒适范围", "tags": ["general", "humi_ok"], "text": "室内相对湿度保持在40%到60%之间，人体感觉最舒适。", "source": "GB/T 18883 室内空气质量标准"}
+{"id": "env_054", "title": "空调温度建议", "tags": ["general", "temp_ok", "temp_warm"], "text": "夏季空调室温建议设在26度左右，兼顾舒适和节能。", "source": "GB 50736 供暖通风设计规范"}
+{"id": "env_055", "title": "空调开多少度合适", "tags": ["general", "temp_warm", "temp_hot"], "text": "夏天开空调，室温设26度左右最合适，也就是常说的空调开几度；既舒适又省电，睡觉时再调高一度到两度。", "source": "GB 50736 供暖通风设计规范"}
+{"id": "env_056", "title": "室内温度标准", "tags": ["general", "temp_ok"], "text": "舒适标准建议冬季室温18到24度、夏季26度左右，同时保持湿度40%到60%。", "source": "GB 50736 供暖通风设计规范"}
+{"id": "env_057", "title": "人多易犯困", "tags": ["general", "air_fair", "air_bad"], "text": "人多时二氧化碳升高容易让人犯困，开窗对流十分钟就能明显缓解。", "source": "GB/T 18883 室内空气质量标准"}
+{"id": "env_058", "title": "污染天外出", "tags": ["general", "air_bad", "air_worse"], "text": "空气质量偏差时外出可以戴口罩，回家后洗脸洗手，减少颗粒物附着。", "source": "WHO 室内空气质量指南"}
+{"id": "env_059", "title": "净化器摆放", "tags": ["air_fair", "air_bad", "air_worse"], "text": "空气净化器放在人常待的位置附近，出风口不要被家具挡住。", "source": "家电使用常识"}
+{"id": "env_060", "title": "用眼休息", "tags": ["general", "light_dim", "light_dark"], "text": "用眼时每隔二十分钟看看远处，屏幕亮度略高于环境光更护眼。", "source": "环境舒适度常识"}
+{"id": "env_061", "title": "读写照度", "tags": ["light_dim", "light_dark"], "text": "读写时桌面照度保持300到500勒克斯，光线从惯用手对侧打过来更舒服。", "source": "GB/T 9473 读写作业台灯性能要求"}
+{"id": "env_062", "title": "睡前环境", "tags": ["general", "temp_ok", "humi_ok"], "text": "睡眠时室温24度左右、湿度50%左右更助眠，光线调暗、环境保持安静。", "source": "ASHRAE 55 热舒适标准"}
+{"id": "env_063", "title": "加湿别过量", "tags": ["humi_high", "humi_wet"], "text": "湿度已经偏高时不要再开加湿器，反而应该以除湿为主。", "source": "环境舒适度常识"}
+{"id": "env_064", "title": "冬季制热风向", "tags": ["temp_cold"], "text": "冬天用空调制热时把风口朝下，热空气上升，全屋暖得更快。", "source": "家电使用常识"}
+{"id": "env_065", "title": "雷雨用电安全", "tags": ["general"], "text": "雷雨天气拔掉不必要的电器插头，避免浪涌损坏设备。", "source": "用电安全常识"}

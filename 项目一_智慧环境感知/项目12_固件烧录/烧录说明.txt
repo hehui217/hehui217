@@ -1,0 +1,44 @@
+═══════════════════════════════════════════
+ 项目1 / 项目2 通用固件烧录说明（Arduino UNO）
+═══════════════════════════════════════════
+
+【固件位置】
+final_project\final_project.ino （主程序，957 行）
+final_project\faces.h          （OLED 表情位图数据）
+
+⚠ 两个文件必须在同一个 final_project 文件夹内，缺一不可（表情动画靠 faces.h）。
+
+【一、装库（Arduino IDE → 工具 → 管理库，搜索安装）】
+1. DHT sensor library（Adafruit）——装它时会提示一并装 Adafruit Unified Sensor，装
+2. LiquidCrystal I2C（Frank de Brabander 版）
+3. Ds1302（搜 "Ds1302"，Msparks/Raine 版均可，接口 ENA/CLK/DAT）
+
+OLED 是固件内置的极简软件 I2C 驱动（A2=SDA，A3=SCL），不装额外库。
+
+【二、烧录步骤】
+1. UNO 用 USB 线接电脑（此时不接 9V 电池也可以烧）
+2. 双击 final_project.ino 打开工程
+3. 工具 → 开发板 → Arduino UNO
+4. 工具 → 端口 → 选出现的 COM 口（不确定就拔插 USB 看哪个新出现）
+5. 点左上角「→」（上传），等底部显示「上传成功」
+6. 验证：工具 → 串口监视器，波特率选 115200——
+   应每秒看到一行 JSON：
+   {"ver":2,"seq":1,"t":25.3,"h":48,"light":312,"air":420,...,"level":0,"alarms":0}
+
+【三、接线核对（烧录后按 项目12_通用接线图.png 接线）】
+D2 按键  | D4 DHT11 | D7 继电器(预留未接) | D8 蜂鸣器(低电平响)
+D9 双色LED(PWM 高电平亮) | D11 激光(预留未接) | A0 光敏 AO | A1 MQ-135 AO
+A2/A3 OLED(SDA/SCL) | A4/A5 LCD1602(SDA/SCL) | D3/D5/D6 DS1302(RST/CLK/DAT)
+电源：各模块 VCC→面包板5V轨、GND→GND轨；UNO 5V/GND 引脚引出两条轨；9V 电池插圆孔座。
+
+【四、烧录后快速自检（不接上位机也能验）】
+1. 串口监视器有 JSON 且数字随环境变化（哈气 DHT11 → t/h 变）→ 固件正常
+2. 遮住光敏 → alarms 出现 0x40，蜂鸣器响短鸣 → 告警链路正常
+3. 拔 DHT11 信号线 → alarms 出现 0x400 → 传感器故障检测正常
+4. OLED 出表情动画、LCD 显示温湿度 → 显示正常
+
+【五、上位机对接】
+- 项目1：上位机大屏_新模式版7.exe（AI 版）
+- 项目2：项目二上位机.py（纯按钮控制版）
+两者都是自动扫 COM 口，串口 115200。同一固件对两个上位机通用——
+项目2 不用重新烧录，插上线连 COM 口即可。

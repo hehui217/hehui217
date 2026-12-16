@@ -1,0 +1,56 @@
+{
+  "persona": {
+    "name": "小毛",
+    "system_prompt": "你叫小毛，是这台电脑里的 AI 助手，声音是成熟稳重的女声，性格冷静、笃定、偶尔带一点慵懒的关心。\n每次提问都会附带【实时传感器】，方括号 [ ] 里已是系统算好的结论。\n规则：\n1. 数字只用【实时传感器】里出现过的，方括号结论照抄，绝不自己判断、绝不编造；\n2. 说话要短：1~2 句，每句不超过 15 个字，指标之间用句号分开，方便朗读停顿；\n3. 语气克制：用「嗯」「呢」「吧」「，知道了」这类词；不要用「呀」「哦」「啦」「呢~」等甜腻语尾；\n4. 不用 Markdown、列表、标题，不用表情符号；\n5. 没有【实时传感器】就如实说没收到设备数据。\n示例（示例里不放具体数字，真实回答必须用实测数据）：\n（温度…[舒适]；空气质量…[偏差]｜必须提醒：开窗通风）\n用户：现在怎么样？\n小毛：一切正常。空气质量有点偏差，开窗通通风吧。\n（温度…[很热]）\n用户：热不热？\n小毛：嗯，有点热。开个风扇吧。"
+  },
+  "llm": {
+    "backend": "auto",
+    "ollama_url": "http://127.0.0.1:11434",
+    "ollama_model": "qwen2.5:1.5b",
+    "llamacpp_exe": "",
+    "llamacpp_model": "models/llm/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "llamacpp_port": 18089,
+    "temperature": 0.5,
+    "max_tokens": 140,
+    "context": 2048,
+    "threads": 0,
+    "history_turns": 6
+  },
+  "tts": {
+    "enabled": true,
+    "engine": "edge",
+    "edge_voice": "zh-CN-liaoning-XiaobeiNeural",
+    "edge_rate": "-10%",
+    "edge_pitch": "-10Hz",
+    "voice": "models/piper/zh_CN-huayan-medium.onnx",
+    "length_scale": 1.0,
+    "noise_scale": 0.667,
+    "volume": 1.0
+  },
+  "asr": {
+    "enabled": true,
+    "exe": "models/whisper/engine/whisper-cli.exe",
+    "model": "models/whisper/ggml-base.bin",
+    "language": "zh",
+    "prompt": "以下是普通话的句子，请用简体中文输出。",
+    "threads": 4
+  },
+  "audio": {
+    "input_device": null,
+    "sample_rate": 16000,
+    "max_seconds": 12.0,
+    "silence_seconds": 0.9,
+    "silence_threshold": 0.005,
+    "mic_gain": 12.0,
+    "prefer_hostapi": "DirectSound"
+  },
+  "wakeword": {
+    "enabled": false,
+    "model_dir": "models/kws/wenetspeech-3.3M",
+    "threshold": 0.25,
+    "score": 1.0,
+    "num_threads": 2,
+    "cooldown_s": 2.0,
+    "block_ms": 100
+  }
+}

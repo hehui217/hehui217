@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/
+vendor/
+models/
+assets/*.wav
+data/memory.sqlite
+*.log
