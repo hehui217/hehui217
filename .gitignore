@@ -5,5 +5,5 @@ logs/
 vendor/
 models/
 assets/*.wav
-data/memory.sqlite
+memory.sqlite
 *.log

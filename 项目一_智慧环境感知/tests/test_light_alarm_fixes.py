@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""光照语义 / 补句不重复 / 告警文案 回归测试（用户实测三连修复）。"""
+"""灯光语义 / 告警闭环 / 告警文案 回归测试（用户实测问题修复）。"""
+import pytest
+
 import ai_assistant as aa
 
 
@@ -149,8 +151,15 @@ def test_normal_long_reply_keeps_nonblocking(monkeypatch):
 
 # ---------- PTT 按住说话：listen 的 ptt 参数透传 ----------
 
+def _require_asr(ai):
+    """归档不含 ASR 模型时，listen 相关用例自动跳过。"""
+    if not ai.asr_ready:
+        pytest.skip("归档不含 ASR 模型")
+
+
 def test_listen_ptt_passthrough(monkeypatch):
     ai = aa.AIAssistant()
+    _require_asr(ai)
     captured = {}
 
     def fake_record(wav, on_level=None, should_stop=None, ptt=False,
@@ -231,6 +240,7 @@ def test_transcribe_samples_noop_when_unavailable(monkeypatch):
 
 def test_listen_partial_callback_wiring(monkeypatch):
     ai = aa.AIAssistant()
+    _require_asr(ai)
     got = {}
     captured = {}
 
